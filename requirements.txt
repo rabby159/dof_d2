@@ -1,0 +1,6 @@
+streamlit>=1.50
+catboost>=1.2
+xgboost>=2.0
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
