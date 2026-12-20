@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import streamlit as st
 
 st.set_page_config(
-    page_title="Dengue Outbreak Early Warning | Daily Hybrid AI",
+    page_title="Dengue Outbreak Early Warning",
     page_icon="🦟",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -348,7 +348,7 @@ with st.sidebar:
 # ---------------------------------------------------------
 st.markdown(f"""
 <div class="hero-box">
-    <span class="hero-badge">Daily Hybrid AI · Zero-Leakage Validated</span>
+    <span class="hero-badge">Daily Hybrid · Zero-Leakage Validated</span>
     <p class="hero-title">Explainable Hybrid LSTM-CatBoost Dengue Outbreak Forecaster</p>
     <p class="hero-sub">National Daily Surveillance &amp; 7-Day Early Warning System · {len(df):,} days ({df['date'].min().date()} to {latest_date.date()})</p>
 </div>
